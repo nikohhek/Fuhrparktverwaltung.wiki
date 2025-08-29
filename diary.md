@@ -112,3 +112,16 @@ jobs:
 👉 Ergebnis:  
 - Bei jedem Push zu `main` baut GitHub automatisch deine App für **alle drei Plattformen**.  
 - Die fertigen Binaries kannst du unter **Actions → Artifacts** herunterladen.  
+
+### Wie baue ich konsolenbasierte Anwendungen?
+
+Zu diesem Zweck gibt es verschiedene Tools (Quelle: ChatGPT):
+
+- **curses**
+- **prompt_toolkit**
+- **textual**
+
+Allgemein sollten einige Anforderungen gestellt werden, welche die Anwendung erfüllen sollte:
+
+- Anwendung soll intuitiv sein
+- Anwendung soll sich "snappy" anfühlen (schnell, reaktiv)
