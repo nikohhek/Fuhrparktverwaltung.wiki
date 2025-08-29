@@ -7,5 +7,7 @@ Dieser Teil des Wikis soll unseren Prozess bei der Entwicklung unseres Programms
 ## Relevante Themen zu Lernen/Recherche
 
 - OOP
+- Persistente Speicherung von Daten
+- Deployment für verschiedene Betriebssysteme (Linux, Windows, Mac)
 - Wie baue ich konsolenbasierte Anwendungen?
 - UML-Klassendiagramme
