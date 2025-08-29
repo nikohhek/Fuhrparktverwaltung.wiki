@@ -59,7 +59,7 @@ print("Daten werden hier gespeichert:", data_dir)
 
 #### ChatGPT-Ergebnisse
 
-##### 2. GitHub CI/CD für Multi-OS Builds
+##### GitHub CI/CD für Multi-OS Builds
 
 ###### Ziel
 - Automatisierte Builds für **Windows, Linux, macOS**.  
