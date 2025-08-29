@@ -33,7 +33,7 @@ Warum wichtig?
 | **Cache**        | `C:\Users\<User>\AppData\Local\AppName\Cache` | `~/.cache/AppName`         | `~/Library/Caches/AppName`     |
 | **Logs**         | `C:\Users\<User>\AppData\Local\AppName\Logs` | `~/.local/state/AppName`   | `~/Library/Logs/AppName`       |
 
-####### Python-Lösung: `platformdirs`
+###### Python-Lösung: `platformdirs`
 ```python
 from platformdirs import user_data_dir, user_config_dir, user_cache_dir
 from pathlib import Path
@@ -56,3 +56,59 @@ print("Daten werden hier gespeichert:", data_dir)
 
 
 ### Deployment für verschiedene Betriebssysteme (Linux, Windows, Mac)
+
+#### ChatGPT-Ergebnisse
+
+##### 2. GitHub CI/CD für Multi-OS Builds
+
+###### Ziel
+- Automatisierte Builds für **Windows, Linux, macOS**.  
+- Nutzung von **GitHub Actions** (VMs mit den Ziel-OS).  
+- Ergebnis: Standalone-Binaries als Artefakte oder Release-Dateien.
+
+###### Minimaler Workflow (`.github/workflows/build.yml`)
+```yaml
+name: Build
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python-version: [3.11]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pyinstaller
+          pip install -r requirements.txt
+
+      - name: Build executable
+        run: |
+          pyinstaller --onefile --console main.py
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-${{ matrix.os }}
+          path: dist/
+```
+
+👉 Ergebnis:  
+- Bei jedem Push zu `main` baut GitHub automatisch deine App für **alle drei Plattformen**.  
+- Die fertigen Binaries kannst du unter **Actions → Artifacts** herunterladen.  
