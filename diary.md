@@ -11,7 +11,7 @@ Dieser Teil des Wikis soll unseren Prozess bei der Entwicklung unseres Programms
 - OOP
 - [Persistente Speicherung von Daten](https://github.com/nikohhek/Fuhrparktverwaltung/wiki/diary#persistente-speicherung-von-daten)
 - [Deployment für verschiedene Betriebssysteme (Linux, Windows, Mac)](https://github.com/nikohhek/Fuhrparktverwaltung/wiki/diary#deployment-f%C3%BCr-verschiedene-betriebssysteme-linux-windows-mac)
-- Wie baue ich konsolenbasierte Anwendungen?
+- [Wie baue ich konsolenbasierte Anwendungen?](https://github.com/nikohhek/Fuhrparktverwaltung/wiki/diary#wie-baue-ich-konsolenbasierte-anwendungen)
 - UML-Klassendiagramme
 
 ### Persistente Speicherung von Daten
