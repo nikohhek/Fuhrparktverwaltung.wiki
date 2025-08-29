@@ -2,7 +2,7 @@
 
 ## Einleitung
 
-Dieser Teil des Wikis soll unseren Prozess bei der Entwicklung unseres Programms dokumentieren.
+Dieser Teil des Wikis soll unseren Prozess bei der Entwicklung unseres Programms dokumentieren. Gleichzeitig soll hier eine Knowledge Base entstehen, in welcher Wissen zu Fragen/Themen abgelegt werden kann
 
 ## Relevante Themen zu Lernen/Recherche
 
