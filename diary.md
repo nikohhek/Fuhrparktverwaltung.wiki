@@ -13,6 +13,7 @@ Dieser Teil des Wikis soll unseren Prozess bei der Entwicklung unseres Programms
 - [Deployment für verschiedene Betriebssysteme (Linux, Windows, Mac)](https://github.com/nikohhek/Fuhrparktverwaltung/wiki/diary#deployment-f%C3%BCr-verschiedene-betriebssysteme-linux-windows-mac)
 - [Wie baue ich konsolenbasierte Anwendungen?](https://github.com/nikohhek/Fuhrparktverwaltung/wiki/diary#wie-baue-ich-konsolenbasierte-anwendungen)
 - UML-Klassendiagramme
+- [Clean Code]
 
 ### Persistente Speicherung von Daten
 
@@ -125,3 +126,10 @@ Allgemein sollten einige Anforderungen gestellt werden, welche die Anwendung erf
 
 - Anwendung soll intuitiv sein
 - Anwendung soll sich "snappy" anfühlen (schnell, reaktiv)
+
+### Clean Code
+
+Man sollte sich einigen, wie man Code schreibt. Dazu gehört:
+
+- Einrückungen einhalten
+- einheitliche Namen für Variablen & Funktionen (verständlich)
