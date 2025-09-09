@@ -13,7 +13,7 @@ Dieser Teil des Wikis soll unseren Prozess bei der Entwicklung unseres Programms
 - [Deployment für verschiedene Betriebssysteme (Linux, Windows, Mac)](https://github.com/nikohhek/Fuhrparktverwaltung/wiki/diary#deployment-f%C3%BCr-verschiedene-betriebssysteme-linux-windows-mac)
 - [Wie baue ich konsolenbasierte Anwendungen?](https://github.com/nikohhek/Fuhrparktverwaltung/wiki/diary#wie-baue-ich-konsolenbasierte-anwendungen)
 - UML-Klassendiagramme
-- [Clean Code]
+- [Clean Code](https://github.com/nikohhek/Fuhrparktverwaltung/wiki/diary#clean-code)
 
 ### Persistente Speicherung von Daten
 
@@ -133,3 +133,7 @@ Man sollte sich einigen, wie man Code schreibt. Dazu gehört:
 
 - Einrückungen einhalten
 - einheitliche Namen für Variablen & Funktionen (verständlich)
+
+#### Variablen und Funktionen
+
+<img width="1160" height="746" alt="image" src="https://github.com/user-attachments/assets/01724cd9-5b21-417e-b9a4-e1358ca6f132" />
